@@ -116,11 +116,6 @@ test('should generate AGENTS.md with single tool selected', async () => {
 
     - Run \`pnpm run test\` to test your code
 
-    ### Biome
-
-    - Run \`pnpm run check\` to lint your code
-    - Run \`pnpm run format\` to format your code
-
     ## Template Info
 
     ### Vanilla Template
@@ -173,10 +168,6 @@ test('should generate AGENTS.md with rslint tool selected', async () => {
     ### Rstest
 
     - Run \`pnpm run test\` to test your code
-
-    ### Rslint
-
-    - Run \`pnpm run lint\` to lint your code
 
     ## Template Info
 
@@ -241,10 +232,6 @@ test('should generate AGENTS.md with eslint tool and template mapping', async ()
     ### Rstest
 
     - Run \`pnpm run test\` to test your code
-
-    ### ESLint
-
-    - Run \`pnpm run lint\` to lint your code
 
     ## Template Info
 
