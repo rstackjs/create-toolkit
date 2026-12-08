@@ -67,14 +67,13 @@ const mocks = rs.hoisted(() => {
     // rslint-disable-next-line @typescript-eslint/no-explicit-any
   }) as any;
 
-  const xSync = rs.fn((command: string, args: string[], options: unknown) => {
-    return {
+  const xSync = rs.fn(
+    (_command: string, _args: string[], _options: unknown) => ({
       stdout: 'true\n',
       stderr: '',
       exitCode: 0,
-    };
-    // rslint-disable-next-line @typescript-eslint/no-explicit-any
-  }) as any;
+    }),
+  );
 
   const spinner = (() => ({
     start: () => {},

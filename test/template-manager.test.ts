@@ -3,7 +3,6 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { beforeEach, expect, test } from 'rstack/test';
 import {
-  isNpmTemplate,
   resolveCustomTemplate,
   resolveNpmTemplate,
   sanitizeCacheKey,
