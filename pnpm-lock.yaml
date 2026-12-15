@@ -201,8 +201,8 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       '@vercel/detect-agent':
-        specifier: ^1.2.8
-        version: 1.2.8
+        specifier: ^2.0.0
+        version: 2.0.0
       deepmerge:
         specifier: ^4.3.1
         version: 4.3.1
@@ -812,9 +812,9 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/detect-agent@1.2.8':
-    resolution: {integrity: sha512-UWwp3rThh2jY0vHU+acV/VlgypTiujhyhWB+O2wKJXHT+5JDqYid41wwX7Vm4zyy18UChNGkd3auMHCztXWktg==}
-    engines: {node: '>=14'}
+  '@vercel/detect-agent@2.0.0':
+    resolution: {integrity: sha512-ekW8fOwyeW9YUiShp8Cb7puriW36zqphNjSLaKgX1+tEG0zRHXu1qXDoyXZxiO4eoQuGtUFMXjANSxT7ZJAh/w==}
+    engines: {node: '>= 22'}
 
   ajv-draft-04@1.0.0:
     resolution: {integrity: sha512-mv00Te6nmYbRp5DCwclxtt7yV/joXJPGS7nM+97GdxvuttCOfgI3K4U25zboyeX0O+myI8ERluxQe5wljMmVIw==}
@@ -1481,7 +1481,7 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vercel/detect-agent@1.2.8': {}
+  '@vercel/detect-agent@2.0.0': {}
 
   ajv-draft-04@1.0.0(ajv@8.20.0):
     optionalDependencies:
